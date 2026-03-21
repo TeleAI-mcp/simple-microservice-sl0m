@@ -1,2 +1,3 @@
-# simple-microservice-sl0m
+# Simple Microservice Sl0M
+
 Automated issue comment bot repository.
